@@ -1,0 +1,162 @@
+{
+  "general": {
+    "profilePhoto": "/content/media/profilePhoto.jpg",
+    "username": "nickfarina",
+    "displayName": "Nick Farina",
+    "profession": "Software Engineer",
+    "location": "Upstate New York",
+    "pronouns": null,
+    "byline": "Software Engineer in Upstate New York",
+    "website": null,
+    "websiteURL": null,
+    "about": null,
+    "status": {
+      "text": null,
+      "emoji": null,
+      "timestamp": null
+    },
+    "sectionOrder": [
+      "Work Experience",
+      "Projects",
+      "Side Projects",
+      "Exhibitions",
+      "Speaking",
+      "Writing",
+      "Awards",
+      "Features",
+      "Volunteering",
+      "Education",
+      "Certifications",
+      "Contact",
+      "Teams"
+    ]
+  },
+  "projects": [],
+  "sideProjects": [],
+  "exhibitions": [],
+  "talks": [],
+  "writing": [],
+  "awards": [],
+  "features": [],
+  "workExperience": [
+    {
+      "id": "bZIrRnQJ0E1qsoMK2wbc",
+      "year": "2019 — Now",
+      "heading": "Independent Software Engineer at Freelance",
+      "url": null,
+      "collaborators": [],
+      "description": "Made the jump to freelance, and have been lucky to get to work on many interesting projects with great developers through a number of different agencies.\n\nThroughout my experience as an independent engineer, I have led projects development projects frequently involving many parties, such as designers, hardware firms, accessibility consultants, and internal client software teams.\n\nMost of the projects I have managed ranged from 3 - 6 months in duration, and have oscillated between greenfield new development, and maintaining/improving existing code bases. My role typically involves overseeing all phases of project development, from initial planning and requirements gathering to final implementation and maintenance, ensuring that we meet deadlines and hand-off high-quality systems and codebases.\n\nSome agencies I've worked with:\nBlackbird Studios (blackbird.us)\nFullsend Solutions (fullsend.io)\n\nAn abridged list of interesting clients:\\\nUniversity of Chicago (uchicago.edu) \\\nSwiss Life (swisslife.com) \\\nThe Department of Justice (justice.gov)\\\nSolana Foundation (solana.org)\\\nLineup (lineup.ai) \\\nSCCHA (scchousingauthority.org) \\\nIndigo Agriculture (indigoag.com)\\\nThe Information (theinformation.com) \\\nNursewallet (nursewallet.co)\n\nThe majority of projects have been Rails apps, with a Typescript React front end and GraphQL all deployed on Heroku. Recently, I have found myself working more with React Native, NextJS and running servers directly on AWS.",
+      "attachments": [],
+      "type": "workExperience",
+      "title": "Independent Software Engineer",
+      "company": "Freelance",
+      "location": ""
+    },
+    {
+      "id": "OfvrzDWeyF17iJDtzURL",
+      "year": "2015 — 2019",
+      "heading": "Software Engineer III (Remote) at Blue Apron",
+      "url": "https://www.blueapron.com/",
+      "collaborators": [],
+      "description": "I was an early member of the Warehouse Management team developing inventory and automation software that powers the company’s 3 warehouses spread across the United States.\n\nWorked on a major redesign of our inventory system that changed how our system tracks the location of inventory. This was a large, in place refactor that required a thoughtful implementation to support new and old functionality while transitioning.\n\nResponsible for developing and optimizing the underlying recursive SQL queries that power the logic used to determine the location of a piece of inventory.\n\nInvolved in migrating existing batch reporting functionality to be closer to real time using event stream processing with Kafka, co-authoring a Kafka development tool to ease Kafka integration into our ecosystem of services in the process, and established development best practices - now adopted by the engineering team at large.\n\nTechnologies used: Ruby on Rails, with Ember front ends with Postgres databases. Redis for some caching, and Kafka (with Rails!) for event streaming.",
+      "attachments": [],
+      "type": "workExperience",
+      "title": "Software Engineer III (Remote)",
+      "company": "Blue Apron",
+      "location": "New York, NY"
+    },
+    {
+      "id": "BimXIBmYkYno4r1z5RwN",
+      "year": "2013 — 2015",
+      "heading": "Lead Engineer at Energywatch",
+      "url": "https://watchwire.ai/",
+      "collaborators": [],
+      "description": "Starting as a data entry intern for the company, I quickly realized the potential to build software systems to automate existing data gathering and analytics workflows. \n\nWorking closely with management, I designed and developed  the company’s flagship Watchwire system from the ground up, an automated, complete commercial realestate utility management system, currently accounting for more than $800m in energy spending and 10m mmbtu in usage.\n\nI also implemented the core budgeting service using advanced statistical analysis of nearly 1m data points per account, capable of predicting an electric account’s next-year usage with a confidence interval of nearly 90%.\n\nIn my time at the company, the team grew from just me to a team of 3 developers whom I mentored and led through day to day development workflows.\n\nThis app was built on the Java Play! framework with Angular on the front end and Postgres for the database, all running on Heroku",
+      "attachments": [],
+      "type": "workExperience",
+      "title": "Lead Engineer",
+      "company": "Energywatch",
+      "location": "New York, NY"
+    }
+  ],
+  "volunteering": [],
+  "education": [],
+  "certifications": [],
+  "contact": [
+    {
+      "id": "Tfet3IzAtKGy8fi2pGJB",
+      "platform": "Email",
+      "handle": "farina.nick@gmail.com",
+      "url": "mailto:farina.nick@gmail.com"
+    },
+    {
+      "id": "U24JSCULvFNXGaLERYKH",
+      "platform": "GitHub",
+      "handle": "nickfarina",
+      "url": "https://github.com/nickfarina"
+    }
+  ],
+  "allCollections": [
+    {
+      "name": "Work Experience",
+      "items": [
+        {
+          "id": "bZIrRnQJ0E1qsoMK2wbc",
+          "year": "2019 — Now",
+          "heading": "Independent Software Engineer at Freelance",
+          "url": null,
+          "collaborators": [],
+          "description": "Made the jump to freelance, and have been lucky to get to work on many interesting projects with great developers through a number of different agencies.\n\nThroughout my experience as an independent engineer, I have led projects development projects frequently involving many parties, such as designers, hardware firms, accessibility consultants, and internal client software teams.\n\nMost of the projects I have managed ranged from 3 - 6 months in duration, and have oscillated between greenfield new development, and maintaining/improving existing code bases. My role typically involves overseeing all phases of project development, from initial planning and requirements gathering to final implementation and maintenance, ensuring that we meet deadlines and hand-off high-quality systems and codebases.\n\nSome agencies I've worked with:\nBlackbird Studios (blackbird.us)\nFullsend Solutions (fullsend.io)\n\nAn abridged list of interesting clients:\\\nUniversity of Chicago (uchicago.edu) \\\nSwiss Life (swisslife.com) \\\nThe Department of Justice (justice.gov)\\\nSolana Foundation (solana.org)\\\nLineup (lineup.ai) \\\nSCCHA (scchousingauthority.org) \\\nIndigo Agriculture (indigoag.com)\\\nThe Information (theinformation.com) \\\nNursewallet (nursewallet.co)\n\nThe majority of projects have been Rails apps, with a Typescript React front end and GraphQL all deployed on Heroku. Recently, I have found myself working more with React Native, NextJS and running servers directly on AWS.",
+          "attachments": [],
+          "type": "workExperience",
+          "title": "Independent Software Engineer",
+          "company": "Freelance",
+          "location": ""
+        },
+        {
+          "id": "OfvrzDWeyF17iJDtzURL",
+          "year": "2015 — 2019",
+          "heading": "Software Engineer III (Remote) at Blue Apron",
+          "url": "https://www.blueapron.com/",
+          "collaborators": [],
+          "description": "I was an early member of the Warehouse Management team developing inventory and automation software that powers the company’s 3 warehouses spread across the United States.\n\nWorked on a major redesign of our inventory system that changed how our system tracks the location of inventory. This was a large, in place refactor that required a thoughtful implementation to support new and old functionality while transitioning.\n\nResponsible for developing and optimizing the underlying recursive SQL queries that power the logic used to determine the location of a piece of inventory.\n\nInvolved in migrating existing batch reporting functionality to be closer to real time using event stream processing with Kafka, co-authoring a Kafka development tool to ease Kafka integration into our ecosystem of services in the process, and established development best practices - now adopted by the engineering team at large.\n\nTechnologies used: Ruby on Rails, with Ember front ends with Postgres databases. Redis for some caching, and Kafka (with Rails!) for event streaming.",
+          "attachments": [],
+          "type": "workExperience",
+          "title": "Software Engineer III (Remote)",
+          "company": "Blue Apron",
+          "location": "New York, NY"
+        },
+        {
+          "id": "BimXIBmYkYno4r1z5RwN",
+          "year": "2013 — 2015",
+          "heading": "Lead Engineer at Energywatch",
+          "url": "https://watchwire.ai/",
+          "collaborators": [],
+          "description": "Starting as a data entry intern for the company, I quickly realized the potential to build software systems to automate existing data gathering and analytics workflows. \n\nWorking closely with management, I designed and developed  the company’s flagship Watchwire system from the ground up, an automated, complete commercial realestate utility management system, currently accounting for more than $800m in energy spending and 10m mmbtu in usage.\n\nI also implemented the core budgeting service using advanced statistical analysis of nearly 1m data points per account, capable of predicting an electric account’s next-year usage with a confidence interval of nearly 90%.\n\nIn my time at the company, the team grew from just me to a team of 3 developers whom I mentored and led through day to day development workflows.\n\nThis app was built on the Java Play! framework with Angular on the front end and Postgres for the database, all running on Heroku",
+          "attachments": [],
+          "type": "workExperience",
+          "title": "Lead Engineer",
+          "company": "Energywatch",
+          "location": "New York, NY"
+        }
+      ]
+    },
+    {
+      "name": "Contact",
+      "items": [
+        {
+          "id": "Tfet3IzAtKGy8fi2pGJB",
+          "platform": "Email",
+          "handle": "farina.nick@gmail.com",
+          "url": "mailto:farina.nick@gmail.com"
+        },
+        {
+          "id": "U24JSCULvFNXGaLERYKH",
+          "platform": "GitHub",
+          "handle": "nickfarina",
+          "url": "https://github.com/nickfarina"
+        }
+      ]
+    }
+  ]
+}
